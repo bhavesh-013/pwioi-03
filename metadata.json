@@ -1,0 +1,8 @@
+{
+  "name": "PWIOI.club — The Student Experience",
+  "description": "A unified editorial campus platform for PW Institute of Innovation across Bengaluru, Noida, Pune, and Lucknow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
